@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-28T13:10:13 IST" name="ParaBank Suite" finished-at="2026-03-28T13:10:54 IST" duration-ms="40876">
+    <groups>
+    </groups>
+    <test started-at="2026-03-28T13:10:13 IST" name="Registration and Account Flow" finished-at="2026-03-28T13:10:54 IST" duration-ms="40876">
+      <class name="tests.ParaBankTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:12 IST" name="setupReport" finished-at="2026-03-28T13:10:13 IST" duration-ms="670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:13 IST" name="setup" finished-at="2026-03-28T13:10:23 IST" duration-ms="10342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initPages()[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:23 IST" name="initPages" finished-at="2026-03-28T13:10:23 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method is-config="true" signature="createTest(java.lang.reflect.Method)[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:23 IST" name="createTest" finished-at="2026-03-28T13:10:23 IST" duration-ms="15" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ParaBankTest.registerTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="registerTest()[pri:1, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:23 IST" name="registerTest" finished-at="2026-03-28T13:10:36 IST" duration-ms="12254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerTest -->
+        <test-method is-config="true" signature="createTest(java.lang.reflect.Method)[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:36 IST" name="createTest" finished-at="2026-03-28T13:10:36 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ParaBankTest.loginTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="loginTest()[pri:2, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:36 IST" name="loginTest" finished-at="2026-03-28T13:10:38 IST" depends-on-methods="tests.ParaBankTest.registerTest" duration-ms="2287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="createTest(java.lang.reflect.Method)[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:38 IST" name="createTest" finished-at="2026-03-28T13:10:38 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ParaBankTest.openAccountTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="openAccountTest()[pri:3, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:38 IST" name="openAccountTest" finished-at="2026-03-28T13:10:40 IST" depends-on-methods="tests.ParaBankTest.loginTest" duration-ms="2311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAccountTest -->
+        <test-method is-config="true" signature="createTest(java.lang.reflect.Method)[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:40 IST" name="createTest" finished-at="2026-03-28T13:10:40 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ParaBankTest.accountOverviewTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="accountOverviewTest()[pri:4, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:40 IST" name="accountOverviewTest" finished-at="2026-03-28T13:10:42 IST" depends-on-methods="tests.ParaBankTest.openAccountTest" duration-ms="1471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accountOverviewTest -->
+        <test-method is-config="true" signature="createTest(java.lang.reflect.Method)[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:42 IST" name="createTest" finished-at="2026-03-28T13:10:42 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ParaBankTest.transferFundsTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="transferFundsTest()[pri:5, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:42 IST" name="transferFundsTest" finished-at="2026-03-28T13:10:43 IST" depends-on-methods="tests.ParaBankTest.accountOverviewTest" duration-ms="1164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- transferFundsTest -->
+        <test-method is-config="true" signature="createTest(java.lang.reflect.Method)[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:43 IST" name="createTest" finished-at="2026-03-28T13:10:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ParaBankTest.billPayTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="billPayTest()[pri:6, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:43 IST" name="billPayTest" finished-at="2026-03-28T13:10:46 IST" depends-on-methods="tests.ParaBankTest.transferFundsTest" duration-ms="3394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- billPayTest -->
+        <test-method is-config="true" signature="createTest(java.lang.reflect.Method)[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:46 IST" name="createTest" finished-at="2026-03-28T13:10:46 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ParaBankTest.findTransactionTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="findTransactionTest()[pri:7, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:46 IST" name="findTransactionTest" finished-at="2026-03-28T13:10:47 IST" depends-on-methods="tests.ParaBankTest.billPayTest" duration-ms="1079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findTransactionTest -->
+        <test-method signature="updateContactTest()[pri:8, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:47 IST" name="updateContactTest" finished-at="2026-03-28T13:10:48 IST" depends-on-methods="tests.ParaBankTest.findTransactionTest" duration-ms="564" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateContactTest -->
+        <test-method is-config="true" signature="createTest(java.lang.reflect.Method)[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:47 IST" name="createTest" finished-at="2026-03-28T13:10:47 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ParaBankTest.updateContactTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method is-config="true" signature="createTest(java.lang.reflect.Method)[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:48 IST" name="createTest" finished-at="2026-03-28T13:10:48 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ParaBankTest.requestLoanTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="requestLoanTest()[pri:9, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:48 IST" name="requestLoanTest" finished-at="2026-03-28T13:10:50 IST" depends-on-methods="tests.ParaBankTest.updateContactTest" duration-ms="2165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- requestLoanTest -->
+        <test-method signature="logoutTest()[pri:10, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:50 IST" name="logoutTest" finished-at="2026-03-28T13:10:51 IST" depends-on-methods="tests.ParaBankTest.requestLoanTest" duration-ms="863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutTest -->
+        <test-method is-config="true" signature="createTest(java.lang.reflect.Method)[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:50 IST" name="createTest" finished-at="2026-03-28T13:10:50 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ParaBankTest.logoutTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:51 IST" name="tearDown" finished-at="2026-03-28T13:10:54 IST" duration-ms="2731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="endReport()[pri:0, instance:tests.ParaBankTest@185a6e9]" started-at="2026-03-28T13:10:54 IST" name="endReport" finished-at="2026-03-28T13:10:55 IST" duration-ms="782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endReport -->
+      </class> <!-- tests.ParaBankTest -->
+    </test> <!-- Registration and Account Flow -->
+  </suite> <!-- ParaBank Suite -->
+</testng-results>

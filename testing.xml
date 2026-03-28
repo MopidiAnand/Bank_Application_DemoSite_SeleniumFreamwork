@@ -1,0 +1,14 @@
+<suite name="ParaBank Suite" parallel="tests" thread-count="2">
+
+    <!-- Optional Parameters -->
+    <parameter name="browser" value="chrome"/>
+
+    <test name="Registration and Account Flow">
+
+        <classes>
+            <class name="tests.ParaBankTest"/>
+        </classes>
+
+    </test>
+
+</suite>
